@@ -1,0 +1,27 @@
+class roommate:
+    def __init__(self, name,course,age,height,favourite food):
+        self.name = name
+        self.course = course
+        self.age = age
+        self.height = height
+        self.favourite_food = favourite food
+        def describe(self):
+            print(f"My name is {self.name}. I am studying {self.course}. I am
+             {self.age} years old and {self.height} tall. My favourite food is {self.favourite_food}.")
+    def describe(self):
+        print(f"My name is {self.name}. I am studying {self.course}. I am {self.age} years old and {self.height} tall. My favourite food is {self.favourite_food}.")
+        roommate1=roommate("Elizabeth","Strategic management",21,"5'2\""<<<,"grilled chicken")
+
+            name="Elizabeth"
+            course="strategic management"
+            age=21
+            height=5'2
+            favouritefood="grilled chicken"
+            return name,course,age,height,favouritefood
+            roommate.describe()
+            
+
+
+
+    
+        

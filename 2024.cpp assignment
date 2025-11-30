@@ -1,0 +1,30 @@
+#include<iostream>
+#include<string>
+struct roomate{
+    std::string name;
+    std::string course;
+    int::age;
+    int::height:
+    std::string favourite food
+    describe()const{
+        std::cout<<"---roommate
+        profile:""<<"name"<<"---"
+        std::endl;
+        std::cout<<"age:"<<age<<
+        std::endl;
+        std::cout<<"height"<<height<<
+        std::endl;
+        std::cout<<"favourite food"<<
+        std::endl;
+        std::cout<<
+        "---------------"
+        <<std::endl;
+        int main(){
+        roommate.name="Elizabeth Akinyi";
+        roommate.course="strategic management";
+        roommate.age=21;
+        roommate.height=5'2
+        roommate.favourite food="grilled chiken"
+        }
+    }
+return 0;}
